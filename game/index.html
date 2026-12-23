@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280, initial-scale=1">
+  <meta name="description" content="BotArena — a replayable sealed-bid duel arena for autonomous bots. Lowest valid bid wins; every order replayable from its seed.">
+  <title>BotArena — replayable sealed-bid duel arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div id="brand">
+      <span class="logo">⬢</span>
+      <h1>BotArena</h1>
+      <span class="tagline">replayable sealed-bid duel arena</span>
+    </div>
+    <nav id="tabs" aria-label="Screens">
+      <button class="tab" data-tab="arena" type="button">Arena</button>
+      <button class="tab" data-tab="replay" type="button">Replay</button>
+      <button class="tab" data-tab="leaderboard" type="button">Leaderboard</button>
+      <button class="tab" data-tab="compare" type="button">Version comparison</button>
+      <button class="tab" data-tab="developer" type="button">Developer</button>
+    </nav>
+  </header>
+  <main id="stage">
+    <section id="screen-arena" class="screen" aria-label="Arena live duel"></section>
+    <section id="screen-replay" class="screen" aria-label="Replay a finished duel"></section>
+    <section id="screen-leaderboard" class="screen" aria-label="Round-robin leaderboard"></section>
+    <section id="screen-compare" class="screen" aria-label="Version comparison"></section>
+    <section id="screen-developer" class="screen" aria-label="Developer"></section>
+  </main>
+  <noscript><p id="noscript">BotArena needs JavaScript: it runs duels of 30 sealed-bid orders entirely in your browser, offline.</p></noscript>
+  <script src="src/engine.js"></script>
+<script src="src/bots.js"></script>
+<script src="src/leaderboard.js"></script>
+<script src="src/compare.js"></script>
+<script src="src/developer.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
